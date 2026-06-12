@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stand / base -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M51,74 L57,74 L57,86 L51,86 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M40,86 L68,86 L68,90 L40,90 Z" />
+    <!-- Outer suspension ring / U-bracket -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,46 C34,66 74,66 74,46" />
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,62 L54,74" />
+    <!-- Microphone Capsule Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,24 C43,19.6 46.6,16 L54,16 C61.4,16 65,19.6 65,24 L65,52 C65,56.4 61.4,60 54,60 C46.6,60 43,56.4 43,52 Z" />
+    <!-- Capsule Metal grille cutouts / detailing -->
+    <path
+        android:fillColor="#151724"
+        android:pathData="M46,29 L62,29 L62,32 L46,32 Z" />
+    <path
+        android:fillColor="#151724"
+        android:pathData="M46,35 L62,35 L62,38 L46,38 Z" />
+    <path
+        android:fillColor="#151724"
+        android:pathData="M46,41 L62,41 L62,44 L46,44 Z" />
+    <!-- Side bands -->
+    <path
+        android:fillColor="#B700FF"
+        android:pathData="M43,45 L45,45 L45,50 L43,50 Z" />
+    <path
+        android:fillColor="#B700FF"
+        android:pathData="M63,45 L65,45 L65,50 L63,50 Z" />
+</vector>

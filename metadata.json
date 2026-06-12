@@ -1,0 +1,8 @@
+{
+  "name": "Remix: MBS Assets",
+  "description": "Premium tracking and checkout assistant for studio recording gear, microphones, and instruments across recording rooms. This should have a login page for users a taskbar, search bar, and catagorie page. I want to be able to view items by location. ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
